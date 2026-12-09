@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+
+# Jupyter autosaves
+.ipynb_checkpoints/
+
+# macOS folder metadata
+.DS_Store
+
+# Datasets (often too large for GitHub)
+data/
+
+# Secrets such as API keys
+.env
